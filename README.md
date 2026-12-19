@@ -1,10 +1,10 @@
 <!-- ===== Header ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E94B6F,100:8B5CF6&height=220&section=header&text=Salma%20Gamal&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=UX%2FUI%20%26%20Product%20Designer&descSize=20&descAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E94B6F,100:8B5CF6&height=220&section=header&text=Salma%20Gamal&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=UX%2FUI%20%C2%B7%20Product%20Designer&descSize=20&descAlignY=58" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=E94B6F&center=true&vCenter=true&width=650&lines=Designing+B2B+%26+SaaS+products+that+just+make+sense;Dashboards+%E2%80%A2+Mobile+Apps+%E2%80%A2+Design+Systems;A+CS+grad+who+speaks+fluent+developer+%F0%9F%A4%9D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=E94B6F&center=true&vCenter=true&width=650&lines=Designing+B2B+and+SaaS+products+that+just+make+sense;Dashboards+%E2%80%A2+Mobile+Apps+%E2%80%A2+Design+Systems;A+CS+grad+who+speaks+fluent+developer+%F0%9F%A4%9D" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -62,26 +62,27 @@ With a **Computer Science degree**, I design with real constraints in mind, and 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ MenuX</h3>
-      <p>A SaaS product for restaurants & cafés: digital menus with WhatsApp ordering.</p>
-      <a href="https://www.behance.net/salmagamal74"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
+      <h3>📒 Daftar App</h3>
+      <p>A personal finance app for tracking expenses and staying on budget. Live on Google Play.</p>
+      <a href="https://www.behance.net/gallery/249907783/Daftar-App"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🏫 Miyar</h3>
-      <p>A school-evaluation inspection mobile app, built for fast field work.</p>
-      <a href="https://www.behance.net/salmagamal74"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
+      <h3>🤝 HabitMate</h3>
+      <p>A social habit-tracking app that helps friends build habits together.</p>
+      <a href="https://www.behance.net/gallery/257015987/HabitMate-Build-Habits-Together"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✅ Habit Mate</h3>
-      <p>A habit-tracking mobile app that keeps building habits simple and motivating.</p>
-      <a href="https://www.behance.net/salmagamal74"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
+      <h3>🚀 Marketing Portfolio Website</h3>
+      <p>A bold landing page for a marketing agency, designed to showcase work and convert visitors.</p>
+      <a href="https://www.behance.net/gallery/251721813/Marketing-Portfolio-Website"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📒 Daftar App</h3>
-      <p>A personal finance app for tracking expenses and staying on budget.</p>
-      <a href="https://www.behance.net/salmagamal74"><img src="https://img.shields.io/badge/View%20Case%20Study-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
+      <h3>🛠️ Bsohula</h3>
+      <p>A service-booking platform with two experiences: one for customers and one for service providers.</p>
+      <a href="https://www.behance.net/gallery/247734077/_"><img src="https://img.shields.io/badge/Customer%20App-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
+      <a href="https://www.behance.net/gallery/248344399/_"><img src="https://img.shields.io/badge/Provider%20App-E94B6F?style=flat-square&logo=behance&logoColor=white" /></a>
     </td>
   </tr>
 </table>
@@ -90,11 +91,10 @@ With a **Computer Science degree**, I design with real constraints in mind, and 
 
 ## 💼 Experience
 
-| Role | Company | Period |
-|---|---|---|
-| **UX/UI Designer** | PDC Group · B2B & SaaS | Sep 2026 – Present |
-| **UX/UI Designer** | Klex | Feb 2026 – May 2026 |
-| **UX/UI Design Intern** | Badihy | Sep 2025 – Jan 2026 |
+| Role | Company |
+|---|---|
+| **UX/UI Designer** | PDC Group · B2B & SaaS |
+| **UX/UI Designer** | Klex |
 
 🎓 **B.Sc. Computer Science**, FCAI, University of Sadat City (2025)
 
