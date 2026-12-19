@@ -100,12 +100,25 @@ With a **Computer Science degree**, I design with real constraints in mind, and 
 
 ---
 
-## 💬 Let's Work Together
-
-Have a product that needs to look great *and* make sense? I'd love to hear about it.
+<h2 align="center">💬 Let's Build Something Great Together</h2>
 
 <p align="center">
-  <a href="mailto:salmagamaal119@gmail.com"><b>salmagamaal119@gmail.com</b></a>
+  Have a product that needs to look great <i>and</i> make sense?<br/>
+  My inbox is always open. Let's turn your idea into an experience people love ✨
+</p>
+
+<p align="center">
+  <a href="mailto:salmagamaal119@gmail.com"><img src="https://img.shields.io/badge/salmagamaal119@gmail.com-E94B6F?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://wa.me/201025675029"><img src="https://img.shields.io/badge/+20%20102%20567%205029-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.behance.net/salmagamal74"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/salmagamaal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/📍%20Based%20in%20Egypt-Available%20Remotely-8B5CF6?style=flat-square" />
 </p>
 
 <!-- ===== Footer ===== -->
